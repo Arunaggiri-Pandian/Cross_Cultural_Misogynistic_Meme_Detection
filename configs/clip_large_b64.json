@@ -1,0 +1,20 @@
+{
+    "model_type": "clip",
+    "model_name": "openai/clip-vit-large-patch14",
+    "image_size": 224,
+    "max_length": 77,
+    "batch_size": 64,
+    "epochs": 30,
+    "learning_rate": 3e-5,
+    "weight_decay": 0.05,
+    "warmup_ratio": 0.1,
+    "gradient_accumulation_steps": 1,
+    "focal_gamma": 2.0,
+    "patience": 10,
+    "dropout": 0.2,
+    "freeze_clip": false,
+    "task": "B",
+    "cultures": ["tamil", "malayalam", "chinese", "western"],
+    "seed": 42,
+    "description": "CLIP ViT-L/14 with batch=64, higher dropout/wd - maximize H100 utilization"
+}

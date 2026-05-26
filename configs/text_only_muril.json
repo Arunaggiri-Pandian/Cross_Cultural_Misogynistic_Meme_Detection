@@ -1,0 +1,17 @@
+{
+    "model_type": "text_only",
+    "model_name": "google/muril-base-cased",
+    "max_length": 256,
+    "batch_size": 32,
+    "epochs": 20,
+    "learning_rate": 2e-5,
+    "weight_decay": 0.05,
+    "warmup_ratio": 0.1,
+    "focal_gamma": 2.0,
+    "patience": 7,
+    "dropout": 0.3,
+    "task": "A",
+    "cultures": ["tamil", "malayalam", "western"],
+    "seed": 42,
+    "description": "Text-only MuRIL baseline (no image) - ablation study"
+}

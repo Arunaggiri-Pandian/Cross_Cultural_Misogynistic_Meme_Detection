@@ -1,0 +1,19 @@
+{
+    "model_type": "vlm",
+    "model_name": "google/paligemma2-3b-pt-224",
+    "max_length": 512,
+    "batch_size": 16,
+    "epochs": 15,
+    "learning_rate": 1e-4,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "gradient_accumulation_steps": 2,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.15,
+    "use_4bit": false,
+    "task": "B",
+    "cultures": ["tamil", "malayalam", "chinese", "western"],
+    "seed": 42,
+    "description": "PaliGemma 2 3B with LoRA - Google VLM with multilingual SigLIP vision encoder"
+}

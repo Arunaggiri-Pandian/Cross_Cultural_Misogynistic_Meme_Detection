@@ -1,0 +1,21 @@
+{
+    "model_type": "separate",
+    "vision_model": "openai/clip-vit-large-patch14",
+    "text_model": "google/muril-base-cased",
+    "fusion": "concat",
+    "image_size": 224,
+    "max_length": 256,
+    "batch_size": 32,
+    "epochs": 30,
+    "learning_rate": 1e-5,
+    "weight_decay": 0.05,
+    "warmup_ratio": 0.1,
+    "gradient_accumulation_steps": 1,
+    "focal_gamma": 2.0,
+    "patience": 10,
+    "dropout": 0.3,
+    "task": "A",
+    "cultures": ["tamil", "malayalam", "western"],
+    "seed": 42,
+    "description": "CLIP ViT-L + MuRIL for Indian languages (Tamil/Malayalam) + English - leveraging proven MuRIL performance from prior tasks"
+}

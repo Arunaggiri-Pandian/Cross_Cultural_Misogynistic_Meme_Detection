@@ -1,0 +1,20 @@
+{
+    "model_type": "clip",
+    "model_name": "openai/clip-vit-base-patch32",
+    "image_size": 224,
+    "max_length": 77,
+    "batch_size": 32,
+    "epochs": 30,
+    "learning_rate": 1e-5,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "gradient_accumulation_steps": 1,
+    "focal_gamma": 2.0,
+    "patience": 7,
+    "dropout": 0.1,
+    "freeze_clip": false,
+    "task": "B",
+    "cultures": ["tamil", "malayalam", "chinese", "western"],
+    "seed": 42,
+    "description": "CLIP ViT-B/32 baseline - joint image+text encoding"
+}

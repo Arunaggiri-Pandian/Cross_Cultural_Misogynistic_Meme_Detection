@@ -1,0 +1,33 @@
+# Deep Learning
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.45.0
+datasets>=2.18.0
+accelerate>=0.28.0
+
+# PEFT (for VLM LoRA fine-tuning)
+peft>=0.10.0
+bitsandbytes>=0.43.0
+
+# Vision
+Pillow>=10.0.0
+open_clip_torch>=2.24.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.4.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.65.0
+safetensors>=0.4.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+huggingface-hub>=0.19.0
+
+# VLM-specific
+qwen-vl-utils>=0.0.2

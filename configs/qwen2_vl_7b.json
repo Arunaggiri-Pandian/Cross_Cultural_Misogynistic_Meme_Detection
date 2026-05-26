@@ -1,0 +1,19 @@
+{
+    "model_type": "vlm",
+    "model_name": "Qwen/Qwen2-VL-7B-Instruct",
+    "max_length": 1024,
+    "batch_size": 2,
+    "epochs": 5,
+    "learning_rate": 2e-4,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "gradient_accumulation_steps": 16,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "use_4bit": false,
+    "task": "B",
+    "cultures": ["tamil", "malayalam", "chinese", "western"],
+    "seed": 42,
+    "description": "Qwen2-VL-7B with LoRA fine-tuning - native multilingual + multimodal"
+}

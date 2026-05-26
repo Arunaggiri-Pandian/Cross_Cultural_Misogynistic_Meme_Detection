@@ -1,0 +1,17 @@
+{
+    "model_type": "image_only",
+    "model_name": "openai/clip-vit-large-patch14",
+    "image_size": 224,
+    "batch_size": 64,
+    "epochs": 30,
+    "learning_rate": 1e-5,
+    "weight_decay": 0.05,
+    "warmup_ratio": 0.1,
+    "focal_gamma": 2.0,
+    "patience": 10,
+    "dropout": 0.3,
+    "task": "A",
+    "cultures": ["tamil", "malayalam"],
+    "seed": 42,
+    "description": "Image-only CLIP ViT-L for Indian partition only (Tamil+Malayalam) - Task A submission"
+}
